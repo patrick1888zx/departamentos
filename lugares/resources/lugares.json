@@ -1,0 +1,61 @@
+{
+  "Parque Nacional Manuel Antonio": {
+    "Información General": {
+      "descripcion": "El parque nacional más icónico de Costa Rica, famoso por sus playas de arena blanca bordeadas de selva tropical y su biodiversidad. Es el lugar perfecto para ver monos y perezosos a pocos metros del mar.",
+      "tipo": "Parque Nacional / Reserva Natural",
+      "época": "Establecido en 1972",
+      "altitud": "0 - 160 msnm",
+      "patrimonio_unesco": false
+    },
+    "Imagen": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/7a/c4/5e/photo1jpg.jpg?w=900&h=500&s=1",
+    "color_tema": "#00897b"
+  },
+
+  "Volcán Arenal y La Fortuna": {
+    "Información General": {
+      "descripcion": "Famoso por su silueta cónica casi perfecta, el Volcán Arenal es el centro de aventura del país. Aunque ya no tiene erupciones de lava visibles, su entorno ofrece aguas termales naturales y selvas exuberantes.",
+      "tipo": "Parque Nacional / Destino de Aventura",
+      "época": "Última gran erupción en 1968",
+      "altitud": "1,633 msnm (cima del volcán)",
+      "patrimonio_unesco": false
+    },
+    "Imagen": "https://www.visitcentroamerica.com/wp-content/uploads/2025/04/Arenal-Volcano-and-La-Fortuna-Costa-Rica-Centroamerica-03.webp",
+    "color_tema": "#4E342E"
+  },
+
+  "Bosque Nuboso Monteverde": {
+    "Información General": {
+      "descripcion": "Un ecosistema místico donde las nubes se asientan directamente sobre los árboles. Es uno de los santuarios de vida silvestre más importantes del mundo, hogar del majestuoso Quetzal.",
+      "tipo": "Reserva Biológica / Ecoturismo",
+      "época": "Fundado por cuáqueros en los años 50",
+      "altitud": "1,440 msnm",
+      "patrimonio_unesco": false
+    },
+    "Imagen": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/09/53/4a/28.jpg",
+    "color_tema": "#1B5E20"
+  },
+
+  "Parque Nacional Tortuguero": {
+    "Información General": {
+      "descripcion": "Conocido como el 'Amazonas de Costa Rica', es un archipiélago de canales y lagunas navegables. Es el sitio de desove más importante del Caribe para la tortuga verde.",
+      "tipo": "Parque Nacional / Humedal",
+      "época": "Protegido desde 1970",
+      "altitud": "0 msnm",
+      "patrimonio_unesco": false
+    },
+    "Imagen": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/44/dd/b3/stunning.jpg?w=1200&h=-1&s=1",
+    "color_tema": "#0288D1"
+  },
+
+  "Teatro Nacional de Costa Rica": {
+    "Información General": {
+      "descripcion": "La joya arquitectónica de San José, símbolo cultural del país construido en el siglo XIX.",
+      "tipo": "Monumento Histórico / Centro Cultural",
+      "época": "Inaugurado en 1897",
+      "altitud": "1,170 msnm",
+      "patrimonio_unesco": false
+    },
+    "Imagen": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/06/67/ae/a1.jpg",
+    "color_tema": "#B8860B"
+  }
+}

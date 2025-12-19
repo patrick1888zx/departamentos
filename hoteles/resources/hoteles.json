@@ -1,0 +1,66 @@
+{
+  "Palacio del Inka, a Luxury Collection Hotel": {
+    "Información General": {
+      "descripcion": "Hotel de lujo situado en un palacio inca del siglo XV, frente al Coricancha. Combina 500 años de historia con servicio de clase mundial.",
+      "categoria": "Lujo - 5 Estrellas",
+      "inauguracion": "2012",
+      "estilo_arquitectonico": "Fusión Inca-Colonial",
+      "certificaciones": ["Marriott Luxury Collection"]
+    },
+    "Destacados": [
+      "Piscina climatizada interior",
+      "Tours históricos guiados",
+      "Ubicación frente al Coricancha"
+    ],
+    "Ideal Para": ["Viajeros culturales", "Viajes premium", "Eventos exclusivos"],
+    "Precio Referencial": "Desde USD 450 por noche",
+    "Imagenes": [
+      "https://cache.marriott.com/content/dam/marriott-renditions/CUZLC/cuzlc-courtyard-4894-hor-wide.jpg",
+      "https://cache.marriott.com/content/dam/marriott-renditions/CUZLC/cuzlc-room.jpg",
+      "https://cache.marriott.com/content/dam/marriott-renditions/CUZLC/cuzlc-pool.jpg"
+    ],
+    "color_tema": "#DAA520"
+  },
+  "Aranwa Cusco Boutique Hotel": {
+    "Información General": {
+      "descripcion": "Hotel boutique de lujo ubicado en una casona colonial del siglo XVI, famoso por su colección de arte virreinal.",
+      "categoria": "Boutique de Lujo - 5 Estrellas",
+      "inauguracion": "2008",
+      "estilo_arquitectonico": "Casona Colonial Restaurada"
+    },
+    "Destacados": [
+      "Suites con jacuzzi y chimenea",
+      "Galería de arte colonial",
+      "Spa de lujo"
+    ],
+    "Ideal Para": ["Parejas", "Viajes románticos", "Turismo cultural"],
+    "Precio Referencial": "Desde USD 380 por noche",
+    "Imagenes": [
+      "https://media-cdn.tripadvisor.com/media/photo-s/22/04/a3/d2/aranwa-paracas-resort.jpg",
+      "https://www.aranwahotels.com/img/cusco-room.jpg",
+      "https://www.aranwahotels.com/img/cusco-patio.jpg"
+    ],
+    "color_tema": "#B8860B"
+  },
+  "Casa Andina Premium Cusco": {
+    "Información General": {
+      "descripcion": "Hotel 4 estrellas en una casona colonial del siglo XVI con excelente equilibrio entre confort, historia y precio.",
+      "categoria": "Primera - 4 Estrellas",
+      "inauguracion": "2005",
+      "estilo_arquitectonico": "Casona Colonial Adaptada"
+    },
+    "Destacados": [
+      "Patios coloniales",
+      "Excelente ubicación",
+      "Muy buena relación calidad-precio"
+    ],
+    "Ideal Para": ["Viajeros culturales", "Familias", "Turismo urbano"],
+    "Precio Referencial": "Desde USD 160 por noche",
+    "Imagenes": [
+      "https://cucharadepalorestaurant.com/media/wp-content/uploads/2017/02/20160411-9440-HDR.jpg",
+      "https://www.casandina.com/img/cusco-room.jpg",
+      "https://www.casandina.com/img/cusco-patio.jpg"
+    ],
+    "color_tema": "#556B2F"
+  }
+}
